@@ -1,5 +1,14 @@
 # 🗳️ AI-Enhanced Voting Management System  
+![Status](https://img.shields.io/badge/Status-In_Progress-yellow)
+
 *A Java-based end-to-end voting system with candidate, voter & party management + beginner-level AI features.*
+
+---
+
+## 🚧 Project Status: Under Development
+This project is currently **in progress**.   
+More features, improvements, and AI modules are being added regularly.  
+Frequent updates will continue until completion.
 
 ---
 
@@ -66,17 +75,3 @@ Recommends candidates based on:
 #### 🤖 B. Crime Severity Analysis
 Rates candidate risk as:
 - Low  
-- Moderate  
-- High  
-
-Based on crime history.
-
-#### 🤖 C. Text Insights (Sentiment-like Analysis)
-Reads comments & classifies as:
-- Positive  
-- Negative  
-- Neutral  
-
----
-
-## 🧱 Project Structure
